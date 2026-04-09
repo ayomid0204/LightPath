@@ -1,0 +1,8 @@
+{
+  "name": "EduServe - Premier Document & Educational Portal",
+  "description": "A comprehensive platform for JAMB, WAEC/NECO, NYSC, and professional document services with AI-powered assistance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
